@@ -1,0 +1,30 @@
+﻿@model List<Ders>
+
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>DersId</th>
+            <th>DersAd</th>
+            <th>DersAciklama</th>
+            <th>DersTarih</th>
+            <th>Sil</th>
+            <th>Güncelle</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var i in Model)
+        {
+            <tr>
+                <td>@i.DersId</td>
+                <td>@i.DersAd</td>
+                <td>@i.DersAciklama</td>
+                <td>@i.date</td>
+                <td><a href="/Ders/Sil/@i.DersId" class="btn btn-danger">Sil</a></td>
+                <td><a href="/Ders/Guncelle/@i.DersId" class="btn btn-warning">Güncelle</a></td>
+
+            </tr>
+        }
+    </tbody>
+</table>
+<a href="/Ders/Ekle" class="btn btn-primary">Ders Ekle</a>

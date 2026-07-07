@@ -1,0 +1,13 @@
+﻿@model Fikir
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="Fikirad">Fikiradi</label>
+        <input type="text" class="form-control" asp-for="Fikirad" value="" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Fikirad">Fikiradi</label>
+        <textarea class="form-control" asp-for="FikirAciklama" ></textarea>
+    </div>
+    <button class="btn btn-primary" type="submit">Fikir Ekle</button>
+</form>

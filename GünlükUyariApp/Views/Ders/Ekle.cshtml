@@ -1,0 +1,16 @@
+﻿@model Ders
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="DersAd">Ad</label>
+        <input type="text" asp-for="DersAd" class="form-control"/>
+    </div>
+    <div class="mb-3">
+        <label asp-for="DersAciklama">DersAciklama</label>
+        <textarea asp-for="DersAciklama" class="form-control"></textarea>
+    </div>
+    <div class="mb-3">
+        <label asp-for="date">date</label>
+        <input type="datetime-local" asp-for="date" class="form-control" />
+    </div>
+    <button class="btn btn-primary" type="submit">Ders Ekle</button>
+</form>
